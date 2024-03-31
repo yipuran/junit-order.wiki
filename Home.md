@@ -35,7 +35,7 @@ public class HelloTest {
 の指定で、@Order(2) 以降のメソッドは実行される。
 
 ```java
-@TestRange(start=2)
+@TestRange(x={1, 3})
 ```
 の指定で、@Order(1)と@Order(3)のメソッドだけが実行される
 ｘ配列の指定をした場合、start, end の指定は無効である。
